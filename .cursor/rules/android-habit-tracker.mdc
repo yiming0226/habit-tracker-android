@@ -1,0 +1,28 @@
+---
+description: Android 习惯打卡器作业编码规范
+globs: ["**/*.kt", "**/*.xml"]
+alwaysApply: true
+---
+
+# 编码规范
+
+- Kotlin only，不允许写 Java
+- 架构 MVVM = Activity/Fragment + ViewModel + Repository
+- 必须用 ConstraintLayout，不允许嵌套 LinearLayout
+- 必须用 DataBinding，不允许 findViewById
+- 协程用 Coroutine + Flow，不用 RxJava / Thread / Handler
+- 持久化用 Room（推荐）或 DataStore，不允许 SharedPreferences
+- Adapter 必须 ListAdapter + DiffUtil，禁止 notifyDataSetChanged
+- Shape Drawable：`<gradient android:angle="...">` 必须填 45 的倍数
+
+## 不要做的事
+
+- 不要写 `findViewById`
+- 不要在 ViewModel 里 import android.view.* / Context
+- 不要在主线程做 IO（用 `withContext(Dispatchers.IO)`）
+- 不要在本作业里引入 Hilt（保持新手友好）
+
+## 项目背景
+
+习惯打卡器 Android 作业，纯本地数据，零网络，零外部 SDK。
+完整需求看 course/homework/android-habit-tracker.md。
