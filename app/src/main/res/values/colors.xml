@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 习惯环品牌色 · Sage & Sand Habit Loop -->
+    <color name="milk_yellow">#FFFDF6ED</color>   <!-- 暖奶油「纸张」底色 -->
+    <color name="peach_cream">#FFDCCFC0</color>   <!-- 柔沙色卡片 -->
+    <color name="sky_blue">#FF778873</color>      <!-- 深森林绿：主操作 / 进度填充 -->
+
+    <color name="brand_primary">#FF50604D</color>
+    <color name="brand_primary_dark">#FF3B4B39</color>
+    <color name="brand_secondary">#FFA1BC98</color>   <!-- 鼠尾草绿 -->
+    <color name="secondary_container">#FFCEEBC4</color>
+    <color name="brand_accent">#FF778873</color>
+
+    <color name="bg_screen">#FFFDF6ED</color>
+    <color name="surface">#FFEDE4D7</color>      <!-- 浅沙卡片，介于奶油底与沙色卡之间 -->
+    <color name="text_primary">#FF3D443B</color>   <!-- 墨绿炭黑，不用纯黑 -->
+    <color name="text_secondary">#FF5A6052</color>
+    <color name="divider">#FFD8CBBC</color>
+
+    <!-- 热力图三档 -->
+    <color name="cell_empty">#FFE8E2D9</color>
+    <color name="cell_low">#FFBACCB4</color>
+    <color name="cell_done">#FF778873</color>
+    <color name="success">#FF4C6546</color>
+
+    <!-- 文字弱化变体（带透明度，便于统一调色 / 暗色模式） -->
+    <color name="text_muted">#995A6052</color>        <!-- 次要文字 ~60%：统计副标题 / 连续天数 / 日期 -->
+    <color name="text_label">#B35A6052</color>        <!-- 表单分区标签 ~70% -->
+    <color name="text_hint">#66A39684</color>         <!-- 输入框占位提示 -->
+    <color name="brand_primary_muted">#9950604D</color> <!-- 半透明品牌色：进度环「今日完成」标签 -->
+    <color name="hero_stroke">#FFC9B9A8</color>       <!-- 详情页封面卡描边 -->
+</resources>

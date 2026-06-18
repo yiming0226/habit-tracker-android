@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">习惯打卡</string>
+
+    <string name="home_title">今日打卡</string>
+    <string name="home_done_label">已完成</string>
+    <string name="streak_keep_fmt">连续坚持 %1$d 天</string>
+    <string name="home_empty">还没有习惯，点右下角 + 添加一个吧</string>
+    <string name="home_summary">今天完成 %1$d / %2$d</string>
+    <string name="home_summary_caption">坚持每一天，进步看得见</string>
+    <string name="streak_fmt">连续 %1$d 天</string>
+    <string name="total_fmt">累计 %1$d 次</string>
+    <string name="action_add">添加习惯</string>
+    <string name="action_profile">个人资料</string>
+
+    <string name="edit_title_new">添加习惯</string>
+    <string name="edit_title_edit">编辑习惯</string>
+    <string name="edit_name_section">你在坚持什么？</string>
+    <string name="edit_name_placeholder">例如：每日阅读</string>
+    <string name="edit_note_hint">备注（可选）</string>
+    <string name="edit_emoji_label">选择分类</string>
+
+    <!-- 习惯分类名称（与 Category 枚举一一对应） -->
+    <string name="category_studying">学习</string>
+    <string name="category_exercise">运动</string>
+    <string name="category_water">喝水</string>
+    <string name="category_meditation">冥想</string>
+    <string name="category_diet">饮食</string>
+    <string name="category_sleep">睡眠</string>
+    <string name="category_journaling">手账</string>
+    <string name="category_focus">专注</string>
+    <string name="category_nature">自然</string>
+    <string name="category_cleaning">清洁</string>
+    <string name="edit_hint">小小的一步，也是伟大的开始。</string>
+    <string name="action_save">保存</string>
+    <string name="action_save_habit">保存习惯</string>
+    <string name="error_name_empty">名称不能为空</string>
+
+    <string name="detail_title">记录成长</string>
+    <string name="detail_history">打卡历程</string>
+    <string name="detail_success_rate">成功率</string>
+    <string name="detail_today_done">今日已打卡</string>
+    <string name="detail_subtitle">坚持就是最好的礼物</string>
+    <string name="heat_less">少</string>
+    <string name="heat_more">多</string>
+    <string name="detail_current_streak">当前连续</string>
+    <string name="detail_longest_streak">最长连续</string>
+    <string name="detail_total">累计打卡</string>
+    <string name="detail_recent">最近 30 天</string>
+    <string name="detail_unit_day">天</string>
+    <string name="detail_unit_times">次</string>
+    <string name="detail_current_label">当前的习惯</string>
+    <string name="detail_note_label">我的备注</string>
+    <string name="detail_record">打卡记录</string>
+    <string name="detail_record_sub">最近 30 天的坚持与成长</string>
+    <string name="detail_quote_default">「坚持，是与时间最温柔的对话。」</string>
+
+    <!-- 各分类的定制谚语（显示在封面下方） -->
+    <string name="quote_studying">「读书，是一座随身携带的避难所。」</string>
+    <string name="quote_exercise">「身体先动起来，光就会照进来。」</string>
+    <string name="quote_water">「一杯清水，是给身体最简单的温柔。」</string>
+    <string name="quote_meditation">「静坐片刻，让心回到此刻。」</string>
+    <string name="quote_diet">「好好吃饭，是最朴素的自爱。」</string>
+    <string name="quote_sleep">「睡个好觉，是明天最好的开始。」</string>
+    <string name="quote_journaling">「把心事写下，日子便有了回声。」</string>
+    <string name="quote_focus">「一次只做一件事，便能听见时间。」</string>
+    <string name="quote_nature">「亲近草木，让生活慢慢生长。」</string>
+    <string name="quote_cleaning">「整理空间，也是在整理心情。」</string>
+    <string name="action_check_today">今天打卡</string>
+    <string name="action_checked_today">今天已打卡</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+    <string name="delete_confirm_title">删除习惯</string>
+    <string name="delete_confirm_msg">删除后该习惯的打卡记录也会清空，确定吗？</string>
+    <string name="action_cancel">取消</string>
+
+    <string name="profile_title">成就回顾</string>
+    <string name="profile_subtitle">成长的足迹，每一天都值得铭记</string>
+    <string name="profile_badges">勋章墙</string>
+    <string name="profile_badges_progress">已点亮 %1$d / %2$d</string>
+
+    <!-- 勋章解锁条件（长按勋章时提示） -->
+    <string name="badge_desc_first">创建第 1 个习惯即可点亮</string>
+    <string name="badge_desc_week">任意习惯连续打卡 7 天</string>
+    <string name="badge_desc_fire">任意习惯连续打卡 14 天</string>
+    <string name="badge_desc_c30">累计打卡满 30 次</string>
+    <string name="badge_desc_master">同时拥有 5 个习惯</string>
+    <string name="badge_desc_persist">任意习惯连续打卡 30 天</string>
+    <string name="badge_desc_early">累计打卡满 100 次</string>
+    <string name="badge_desc_king">累计打卡满 200 次</string>
+    <string name="badge_locked_hint">未解锁 · %1$s</string>
+    <string name="badge_unlocked_hint">已点亮 · %1$s</string>
+    <string name="profile_name_hint">你的昵称</string>
+    <string name="profile_reminder">每日提醒</string>
+    <string name="profile_stat_habits">习惯总数</string>
+    <string name="profile_stat_checkins">累计打卡</string>
+    <string name="profile_stat_best">最佳连续</string>
+    <string name="profile_saved">已保存</string>
+</resources>
